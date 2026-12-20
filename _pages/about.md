@@ -21,6 +21,7 @@ Prior to joining Penn State, I received my Master’s degree in Information Scie
 
 # News
 
+- Our paper won the **Best Demo Paper Award** at the IEEE International Conference on Big Data 2026 (BigData'26)!
 - One paper accepted by the IEEE International Conference on Big Data 2026 (BigData'26)!
 - Awarded the IST Graduate Programs Travel Award!
 - One paper accepted by ACM Multimedia 2026 (MM'26)!
