@@ -1,0 +1,371 @@
+/* ==========================================================================
+   Site-specific styles, loaded after main.css.
+
+   Plain CSS rather than SCSS so it can be edited without the Jekyll Sass
+   pipeline. Colors follow the Penn State palette (Beaver Blue / Nittany Navy).
+   ========================================================================== */
+
+:root {
+  --accent: #1e407c;
+  --accent-dark: #001e44;
+  --accent-soft: #eef3fa;
+  --ink: #23272c;
+  --muted: #5d6874;
+  --line: #e4e8ee;
+  --award: #a86b00;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --global-text-color: var(--ink);
+  --global-link-color: var(--accent);
+  --global-link-color-hover: var(--accent-dark);
+  --global-link-color-visited: var(--accent);
+  --global-masthead-link-color: var(--muted);
+  --global-masthead-link-color-hover: var(--accent);
+}
+
+html, body, button, input,
+h1, h2, h3, h4, h5, h6,
+.page__title, .page__content, .author__name,
+.sidebar p, .sidebar li, .greedy-nav a, .page__footer {
+  font-family: var(--font);
+}
+
+body { color: var(--ink); }
+
+/* --------------------------------------------------------------------------
+   Layout: drop the empty right gutter and keep a readable line length
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 1280px) {
+  #main, .masthead__inner-wrap { max-width: 1200px; }
+}
+
+@media (min-width: 925px) {
+  .page { padding-right: 0; }
+  .page .page__inner-wrap { max-width: 860px; }
+}
+
+/* --------------------------------------------------------------------------
+   Masthead
+   -------------------------------------------------------------------------- */
+
+.masthead { border-bottom: 1px solid var(--line); }
+
+.greedy-nav a { color: var(--muted); font-weight: 500; }
+.greedy-nav a:hover { color: var(--accent); }
+.greedy-nav .masthead__menu-item--lg a { color: var(--ink); font-weight: 700; }
+.greedy-nav .visible-links a::before { background: var(--accent); height: 2px; }
+.greedy-nav .masthead__menu-item--lg a::before { display: none; }
+.greedy-nav a.is-active { color: var(--accent); }
+.greedy-nav .visible-links a.is-active::before { transform: scaleX(1); }
+
+/* --------------------------------------------------------------------------
+   Sidebar
+   -------------------------------------------------------------------------- */
+
+.author__avatar img { border-color: var(--line); }
+.author__name { color: var(--ink); font-weight: 700; }
+.author__bio, .author__pronouns { color: var(--muted); }
+
+/* Let long entries (the university name) wrap under their text instead of
+   being clipped, with the icon kept in its own column. */
+.author__urls li { white-space: normal; }
+.author__urls li.author__desktop,
+.author__urls li.author__email,
+.author__urls a {
+  display: flex;
+  align-items: baseline;
+}
+.author__urls li i, .author__urls a i { flex: none; }
+.author__urls a:hover { color: var(--accent); }
+
+@media (max-width: 924px) {
+  .sidebar { margin-top: 1.5em; }
+  .author__avatar { width: 64px; }
+  .author__avatar img { width: 64px; }
+}
+
+.author__urls-wrapper .btn--inverse {
+  color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  font-weight: 600;
+}
+.author__urls-wrapper .btn--inverse:hover { color: #fff !important; background-color: var(--accent); }
+
+.greedy-nav > button { background-color: var(--accent); border-radius: 6px; }
+
+/* --------------------------------------------------------------------------
+   Page typography
+   -------------------------------------------------------------------------- */
+
+.page__title {
+  color: var(--ink);
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 1rem;
+}
+
+.page__content { font-size: 0.95rem; line-height: 1.7; }
+
+.page__content h1,
+.page__content h2 {
+  color: var(--ink);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 2.4rem 0 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.page__content h3 {
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 1.8rem 0 0.6rem;
+}
+
+.page__content a { text-decoration: none; }
+.page__content a:hover { text-decoration: underline; }
+
+/* --------------------------------------------------------------------------
+   Job-market callout
+   -------------------------------------------------------------------------- */
+
+.callout {
+  margin: 1.4rem 0 0.5rem;
+  padding: 0.85rem 1.1rem;
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+}
+.callout strong { color: var(--accent-dark); }
+.callout a { font-weight: 600; white-space: nowrap; }
+
+/* --------------------------------------------------------------------------
+   News
+   -------------------------------------------------------------------------- */
+
+.news { list-style: none; margin: 0; padding: 0; }
+.news li {
+  display: grid;
+  grid-template-columns: 5.6rem 1fr;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.news li:last-child { border-bottom: 0; }
+.news__date {
+  color: var(--accent);
+  font-size: 0.85em;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-top: 0.1em;
+}
+.news__award { color: var(--award); margin-right: 0.3em; }
+
+/* --------------------------------------------------------------------------
+   Research directions
+   -------------------------------------------------------------------------- */
+
+.themes { display: grid; gap: 1.1rem; }
+.theme {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr;
+  gap: 0.9rem;
+}
+.theme__icon {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+}
+.theme__title { font-weight: 700; margin: 0.1rem 0 0.2rem; }
+.theme__desc { margin: 0 0 0.45rem; color: var(--ink); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }
+.chip {
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.78em;
+  font-weight: 500;
+  line-height: 1.7;
+  white-space: nowrap;
+}
+a.chip:hover { border-color: var(--accent); background: var(--accent-soft); text-decoration: none; }
+
+/* --------------------------------------------------------------------------
+   Timeline rows (experience, teaching): title left, dates right
+   -------------------------------------------------------------------------- */
+
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.2rem 1rem;
+  margin: 0;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.timeline li:last-child { border-bottom: 0; }
+.timeline__role { font-weight: 600; }
+.timeline__org { color: var(--muted); }
+.timeline__date {
+  color: var(--muted);
+  font-size: 0.88em;
+  white-space: nowrap;
+  padding-top: 0.1em;
+}
+.timeline__note { grid-column: 1 / -1; color: var(--muted); font-size: 0.9em; }
+
+@media (max-width: 600px) {
+  .timeline li { grid-template-columns: 1fr; }
+}
+
+/* --------------------------------------------------------------------------
+   Publications
+   -------------------------------------------------------------------------- */
+
+.pub-note { color: var(--muted); font-size: 0.88em; margin: 0 0 0.5rem; }
+
+.pub {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 1.2rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.pub:last-of-type { border-bottom: 0; }
+
+.pub__thumb {
+  width: 190px;
+  height: 118px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pub__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 4px;
+}
+.pub__thumb--venue {
+  flex-direction: column;
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+.pub__thumb--venue span + span { font-size: 0.8em; font-weight: 500; }
+
+.pub__title { font-weight: 700; line-height: 1.4; margin-bottom: 0.2rem; }
+.pub__authors { color: var(--muted); font-size: 0.92em; line-height: 1.5; }
+.pub__authors b { color: var(--ink); font-weight: 600; }
+.pub__meta { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.45rem 0 0.4rem; }
+
+.venue, .award {
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  border-radius: 4px;
+  font-size: 0.78em;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.venue { background: var(--accent); color: #fff; }
+.venue--pending { background: var(--accent-soft); color: var(--accent); }
+.award { background: #fff4dc; color: var(--award); }
+.award i { margin-right: 0.25em; }
+
+.pub__links { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.pub-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink) !important;
+  font-size: 0.8em;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.pub-btn:hover { border-color: var(--accent); color: var(--accent) !important; text-decoration: none !important; }
+
+@media (max-width: 600px) {
+  .pub { grid-template-columns: 1fr; gap: 0.7rem; }
+  .pub__thumb { width: 100%; height: 160px; }
+  .pub__thumb--venue { display: none; }
+}
+
+/* --------------------------------------------------------------------------
+   Talks
+   -------------------------------------------------------------------------- */
+
+.talks { list-style: none; margin: 0; padding: 0; }
+.talks li {
+  display: grid;
+  grid-template-columns: 6.6rem 1fr;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.talks li:last-child { border-bottom: 0; }
+.talk__type {
+  align-self: start;
+  justify-self: start;
+  margin-top: 0.15em;
+  padding: 0.05rem 0.5rem;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.75em;
+  font-weight: 600;
+  line-height: 1.7;
+  white-space: nowrap;
+}
+.talk__title { font-weight: 600; line-height: 1.45; }
+.talk__venue { color: var(--muted); font-size: 0.9em; }
+
+@media (max-width: 600px) {
+  .talks li { grid-template-columns: 1fr; gap: 0.25rem; }
+}
+
+/* --------------------------------------------------------------------------
+   Service
+   -------------------------------------------------------------------------- */
+
+.service-years { margin: 0; }
+.service-years > div {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 0.8rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.service-years > div:last-child { border-bottom: 0; }
+.service-years dt, .service-years dd { font-size: 1em; line-height: 1.6; margin: 0; }
+.service-years dt { color: var(--accent); font-weight: 600; }
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+.page__footer { background: transparent; border-top: 1px solid var(--line); color: var(--muted); }
+.page__footer-copyright { color: var(--muted); }

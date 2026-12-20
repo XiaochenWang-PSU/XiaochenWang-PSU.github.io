@@ -7,14 +7,14 @@ redirect_from:
   - "/service.html"
 ---
 
-
-
 ### Conference Program Committee Member | Reviewer
 
-- 2026: ACL, KDD, COLM, ICML, EMNLP
-- 2025: AAAI, AISTATS, ICLR, WWW, PAKDD, ACL, KDD, IJCAI, EMNLP, IEEE BigData
-- 2024: AAAI, AISTATS, EMNLP, AMIA, NAACL
-- 2023: CIKM, AAAI
+<dl class="service-years">
+<div><dt>2026</dt><dd>ACL, KDD, COLM, ICML, EMNLP</dd></div>
+<div><dt>2025</dt><dd>AAAI, AISTATS, ICLR, WWW, PAKDD, ACL, KDD, IJCAI, EMNLP, IEEE BigData</dd></div>
+<div><dt>2024</dt><dd>AAAI, AISTATS, EMNLP, AMIA, NAACL</dd></div>
+<div><dt>2023</dt><dd>CIKM, AAAI</dd></div>
+</dl>
 
 ### Journal Reviewer
 

@@ -7,74 +7,42 @@ redirect_from:
   - "/publications.html"
 ---
 
+<p class="pub-note">&#42; Equal contribution</p>
+
 ## Peer-reviewed Papers
 
-**MKG-RAG-Bench: Benchmarking Retrieval in Multimodal Knowledge Graph Augmented Generation**  
-**Xiaochen Wang**, Bao Hoang, Han Liu, Ting Wang, Fenglong Ma  
-*KDD'26*
+### 2026
 
-**GPR: Empowering Generation with Graph-Pretrained Retriever**  
-**Xiaochen Wang**, Zongyu Wu, Yuan Zhong, Xiang Zhang, Suhang Wang, Fenglong Ma  
-*WWW'26*
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/mkgrag.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">MKG-RAG-Bench: Benchmarking Retrieval in Multimodal Knowledge Graph Augmented Generation</div><div class="pub__authors"><b>Xiaochen Wang</b>, Bao Hoang, Han Liu, Ting Wang, Fenglong Ma</div><div class="pub__meta"><span class="venue">KDD 2026</span></div><div class="pub__links"><a class="pub-btn" href="https://doi.org/10.1145/3770855.3817570"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://arxiv.org/abs/2606.26458"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/XiaochenWang-PSU/MKG-RAG-Bench"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/gpr.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">GPR: Empowering Generation with Graph-Pretrained Retriever</div><div class="pub__authors"><b>Xiaochen Wang</b>, Zongyu Wu, Yuan Zhong, Xiang Zhang, Suhang Wang, Fenglong Ma</div><div class="pub__meta"><span class="venue">WWW 2026</span></div><div class="pub__links"><a class="pub-btn" href="https://arxiv.org/abs/2506.00261"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a></div></div></div>
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/kamr.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">KAMR: Grounding Generation via Knowledge-Aligned Multi-hop Retrieval</div><div class="pub__authors"><b>Xiaochen Wang</b>, Yuan Zhong, Haoyu Wang, Ting Wang, Fenglong Ma</div><div class="pub__meta"><span class="venue">COLM 2026</span></div><div class="pub__links"><a class="pub-btn" href="https://openreview.net/forum?id=elRCXSuBki"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://arxiv.org/abs/2607.27136"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/XiaochenWang-PSU/KAMR"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/medmkg.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">MedMKG: Benchmarking Medical Knowledge Exploitation with Multimodal Knowledge Graph</div><div class="pub__authors"><b>Xiaochen Wang</b>, Yuan Zhong, Lingwei Zhang, Lisong Dai, Ting Wang, Fenglong Ma</div><div class="pub__meta"><span class="venue">ACM MM 2026</span></div><div class="pub__links"><a class="pub-btn" href="https://doi.org/10.1145/3767308.3838656"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://arxiv.org/abs/2505.17214"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/XiaochenWang-PSU/MedMKG"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb pub__thumb--venue"><span>IEEE BigData</span><span>2026</span></div><div class="pub__body"><div class="pub__title">Proto-OKN NIKG: A Neural-Symbolic Knowledge Warehouse for Neighborhood Information</div><div class="pub__authors">Yi-Hsiang Chang, Xiaoze Liu, Yi-Chung Chen, Wentao Chen, <b>Xiaochen Wang</b>, Junyu Luo, Sipeng Zhang, Tianle Wang, Zilong Wang, Jingbo Shang, Fenglong Ma, Daniel C. Semenza, Jing Gao</div><div class="pub__meta"><span class="venue">IEEE BigData 2026</span><span class="award"><i class="fa-solid fa-trophy" aria-hidden="true"></i>Best Demo Paper Award</span></div></div></div>
 
-**KAMR: Grounding Generation via Knowledge-Aligned Multi-hop Retrieval**  
-**Xiaochen Wang**, Yuan Zhong, Haoyu Wang, Ting Wang, Fenglong Ma  
-*COLM'26*
+### 2025
 
-**MedMKG: Benchmarking Medical Knowledge Exploitation with Multimodal Knowledge Graph**  
-**Xiaochen Wang**, Yuan Zhong, Lingwei Zhang, Lisong Dai, Ting Wang, Fenglong Ma  
-*MM'26*
+<div class="pub"><div class="pub__thumb pub__thumb--venue"><span>KDD</span><span>2025</span></div><div class="pub__body"><div class="pub__title">MedDiTPro: A Prompt-Guided Diffusion Transformer for Multimodal Longitudinal Medical Data Synthesis</div><div class="pub__authors">Yuan Zhong, <b>Xiaochen Wang</b>, Jiaqi Wang, Xiaokun Zhang, Fenglong Ma</div><div class="pub__meta"><span class="venue">KDD 2025</span></div><div class="pub__links"><a class="pub-btn" href="https://doi.org/10.1145/3711896.3737045"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://github.com/zhongyuan1996/MedDiTPro"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb pub__thumb--venue"><span>AAAI</span><span>2025</span></div><div class="pub__body"><div class="pub__title">Developing Multimodal Healthcare Foundation Model: From Data-driven to Knowledge-enhanced</div><div class="pub__authors"><b>Xiaochen Wang</b></div><div class="pub__meta"><span class="venue">AAAI 2025</span></div><div class="pub__links"><a class="pub-btn" href="https://ojs.aaai.org/index.php/AAAI/article/view/35230"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></div></div></div>
 
-**MedDiTPro: A Prompt-Guided Diffusion Transformer for Multimodal Longitudinal Medical Data Synthesis**  
-Yuan Zhong, **Xiaochen Wang**, Jiaqi Wang, Xiaokun Zhang, Fenglong Ma  
-*KDD'25*
+### 2024
 
-**Developing Multimodal Healthcare Foundation Model: From Data-driven to Knowledge-enhanced**  
-**Xiaochen Wang**  
-*AAAI'25*
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/fedkim.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">FEDKIM: Adaptive Federated Knowledge Injection into Medical Foundation Models</div><div class="pub__authors"><b>Xiaochen Wang</b>&#42;, Jiaqi Wang&#42;, Houping Xiao, Jinghui Chen, Fenglong Ma</div><div class="pub__meta"><span class="venue">EMNLP 2024</span></div><div class="pub__links"><a class="pub-btn" href="https://arxiv.org/abs/2408.10276"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/XiaochenWang-PSU/FedKIM"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/fedmeki.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">FEDMEKI: A Benchmark for Scaling Medical Foundation Models via Federated Knowledge Injection</div><div class="pub__authors">Jiaqi Wang&#42;, <b>Xiaochen Wang</b>&#42;, Lingjuan Lyu, Jinghui Chen, Fenglong Ma</div><div class="pub__meta"><span class="venue">NeurIPS 2024</span><span class="award"><i class="fa-solid fa-star" aria-hidden="true"></i>Spotlight</span></div><div class="pub__links"><a class="pub-btn" href="https://papers.nips.cc/paper_files/paper/2024/hash/0235cbb8cd6425d0b55daefce388fc0b-Abstract-Datasets_and_Benchmarks_Track.html"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://arxiv.org/abs/2408.09227"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/psudslab/FEDMEKI"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/unity.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">Unity in Diversity: Collaborative Pre-training Across Multimodal Medical Sources</div><div class="pub__authors"><b>Xiaochen Wang</b>, Junyu Luo, Jiaqi Wang, Yuan Zhong, et al.</div><div class="pub__meta"><span class="venue">ACL 2024</span></div><div class="pub__links"><a class="pub-btn" href="https://aclanthology.org/2024.acl-long.199/"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://github.com/XiaochenWang-PSU/MedCSP"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/poolingbias.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">Mitigating Pooling Bias in E-commerce Search via False Negative Estimation</div><div class="pub__authors"><b>Xiaochen Wang</b>, Xiao Xiao, Ruhan Zhang, Xuan Zhang, Taesik Na, Tejaswi Tenneti, Haixun Wang, Fenglong Ma</div><div class="pub__meta"><span class="venue">KDD 2024</span></div><div class="pub__links"><a class="pub-btn" href="https://doi.org/10.1145/3637528.3671630"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://arxiv.org/abs/2311.06444"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/XiaochenWang-PSU/BHNS_Cross_Encoder"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb pub__thumb--venue"><span>KDD</span><span>2024</span></div><div class="pub__body"><div class="pub__title">Synthesizing Multimodal Electronic Health Records via Predictive Diffusion Models</div><div class="pub__authors">Yuan Zhong, <b>Xiaochen Wang</b>, Jiaqi Wang, Xiaokun Zhang, et al.</div><div class="pub__meta"><span class="venue">KDD 2024</span></div><div class="pub__links"><a class="pub-btn" href="https://doi.org/10.1145/3637528.3671836"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://arxiv.org/abs/2406.13942"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/zhongyuan1996/EHRPD"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
 
-**FEDKIM: Adaptive Federated Knowledge Injection into Medical Foundation Models**  
-**Xiaochen Wang\***, Jiaqi Wang\*, Houping Xiao, Jinghui Chen, Fenglong Ma  
-*EMNLP'24*
+### 2023
 
-**FEDMEKI: A Benchmark for Scaling Medical Foundation Models via Federated Knowledge Injection**  
-Jiaqi Wang\*, **Xiaochen Wang\***, Lingjuan Lyu, Jinghui Chen, Fenglong Ma  
-*NeurIPS'24 (Spotlight)*
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/medhmp.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">Hierarchical Pretraining on Multimodal Electronic Health Records</div><div class="pub__authors"><b>Xiaochen Wang</b>, Junyu Luo, Jiaqi Wang, Ziyi Yin, Suhan Cui, Yuan Zhong, et al.</div><div class="pub__meta"><span class="venue">EMNLP 2023</span></div><div class="pub__links"><a class="pub-btn" href="https://aclanthology.org/2023.emnlp-main.171/"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://arxiv.org/abs/2310.07871"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a><a class="pub-btn" href="https://github.com/XiaochenWang-PSU/MedHMP"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb pub__thumb--venue"><span>CIKM</span><span>2023</span></div><div class="pub__body"><div class="pub__title">pADR: Towards Personalized Adverse Drug Reaction Prediction</div><div class="pub__authors">Junyu Luo, Cheng Qian, <b>Xiaochen Wang</b>, Lucas Glass, Fenglong Ma</div><div class="pub__meta"><span class="venue">CIKM 2023</span></div><div class="pub__links"><a class="pub-btn" href="https://doi.org/10.1145/3583780.3615490"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></div></div></div>
 
-**Unity in Diversity: Collaborative Pre-training Across Multimodal Medical Sources**  
-**Xiaochen Wang**, Junyu Luo, Jiaqi Wang, Yuan Zhong, et al.  
-*ACL'24*
+### 2022
 
-**Mitigating Pooling Bias in E-commerce Search via False Negative Estimation**  
-**Xiaochen Wang**, Xiao Xiao, Ruhan Zhang, Xuan Zhang, Taesik Na, Tejaswi Tenneti, Haixun Wang, Fenglong Ma  
-*KDD'24*
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/ner.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">Sentence-Level Resampling for Named Entity Recognition</div><div class="pub__authors"><b>Xiaochen Wang</b>, Yue Wang</div><div class="pub__meta"><span class="venue">NAACL 2022</span></div><div class="pub__links"><a class="pub-btn" href="https://aclanthology.org/2022.naacl-main.156/"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a><a class="pub-btn" href="https://github.com/XiaoChen-W/NER_Adaptive_Resampling"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div></div></div>
+<div class="pub"><div class="pub__thumb pub__thumb--venue"><span>AMIA</span><span>2022</span></div><div class="pub__body"><div class="pub__title">Enabling Scientific Reproducibility through FAIR Data Management</div><div class="pub__authors"><b>Xiaochen Wang</b>, Yue Wang, José-Luis Ambite, Abhishek Appaji, et al.</div><div class="pub__meta"><span class="venue">AMIA 2022</span></div><div class="pub__links"><a class="pub-btn" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10148274/"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></div></div></div>
+<div class="pub"><div class="pub__thumb"><img src="/images/pubs/esr.jpg" alt="" loading="lazy"></div><div class="pub__body"><div class="pub__title">Extreme Systematic Reviews: A Large Literature Screening Dataset</div><div class="pub__authors">Jingwen Hou&#42;, <b>Xiaochen Wang</b>&#42;, Jean-Jacques Dubois, R. Byron Rice, Amanda Haddock, Yue Wang</div><div class="pub__meta"><span class="venue">CIKM 2022</span></div><div class="pub__links"><a class="pub-btn" href="https://doi.org/10.1145/3511808.3557600"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a></div></div></div>
 
-**Synthesizing Multimodal Electronic Health Records via Predictive Diffusion Models**  
-Yuan Zhong, **Xiaochen Wang**, Jiaqi Wang, Xiaokun Zhang, et al.  
-*KDD'24*
+## Preprints &amp; Submissions
 
-**Hierarchical Pretraining on Multimodal Electronic Health Records**  
-**Xiaochen Wang**, Junyu Luo, Jiaqi Wang, Ziyi Yin, Suhan Cui, Yuan Zhong, et al.  
-*EMNLP'23*
-
-**pADR: Towards Personalized Adverse Drug Reaction Prediction**  
-Junyu Luo, Cheng Qian, **Xiaochen Wang**, Lucas Glass, Fenglong Ma  
-*CIKM'23*
-
-**Sentence-Level Resampling for Named Entity Recognition**  
-**Xiaochen Wang**, Yue Wang  
-*NAACL'22*
-
-**Enabling Scientific Reproducibility through FAIR Data Management**  
-**Xiaochen Wang**, Yue Wang, José-Luis Ambite, Abhishek Appaji, et al.  
-*AMIA'22*
-
-**Extreme Systematic Reviews: A Large Literature Screening Dataset**  
-Jingwen Hou\*, **Xiaochen Wang\***, Jean-Jacques Dubois, R. Byron Rice, Amanda Haddock, Yue Wang  
-*CIKM'22*
-
-## Preprints & Submissions
-
-**Synthesizing Longitudinal Multimodal Clinical Data via Staged Adaptation of Any-to-Any Models**  
-Yuan Zhong, Ziyi Yin, **Xiaochen Wang**, Yuning Xie, Jing Gao, Fenglong Ma  
-*Submitted to NeurIPS'26*
+<div class="pub"><div class="pub__thumb pub__thumb--venue"><span>Preprint</span><span></span></div><div class="pub__body"><div class="pub__title">Synthesizing Longitudinal Multimodal Clinical Data via Staged Adaptation of Any-to-Any Models</div><div class="pub__authors">Yuan Zhong, Ziyi Yin, <b>Xiaochen Wang</b>, Yuning Xie, Jing Gao, Fenglong Ma</div><div class="pub__meta"><span class="venue venue--pending">Submitted to NeurIPS 2026</span></div></div></div>
