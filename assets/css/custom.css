@@ -288,7 +288,6 @@ a.chip:hover { border-color: var(--accent); background: var(--accent-soft); text
   line-height: 1.7;
 }
 .venue { background: var(--accent); color: #fff; }
-.venue--pending { background: var(--accent-soft); color: var(--accent); }
 .award { background: #fff4dc; color: var(--award); }
 .award i { margin-right: 0.25em; }
 
